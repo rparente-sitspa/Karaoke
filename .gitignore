@@ -1,0 +1,9 @@
+node_modules/ 
+.env 
+.env.* 
+!.env.example 
+coverage/ 
+*.log 
+.DS_Store 
+.gitattributes — normalizza i fine riga nel repo, qualunque sia il sistema: 
+* text=auto eol=lf 
