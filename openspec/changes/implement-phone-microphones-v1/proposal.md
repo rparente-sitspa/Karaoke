@@ -48,7 +48,7 @@ Nessuna modifica di comportamento rispetto alle spec: la change implementa i req
 - **Codice nuovo:** `protocol/`, `pc/` (con `tools/sim/` e `tests/`), `android/`.
 - **Codice modificato:** `package.json`, `package-lock.json`, `README.md`, `CONTRIBUTING.md`, `.github/pull_request_template.md`, `.gitignore`, `.gitattributes` (riguarda solo gli strumenti).
 - **Dipendenze:**
-  - PC: dear-imgui, speexdsp, rnnoise, nlohmann-json, gtest (tramite vcpkg);
+  - PC: dear-imgui, speexdsp, nlohmann-json, gtest (tramite vcpkg) e RNNoise (compilato dai sorgenti, vedi design N4);
   - Android: Oboe;
   - si rimuove `express`.
 - **Strumenti di build:** Visual Studio 2022 con CMake e vcpkg; Android Studio con NDK (minSdk 29).
