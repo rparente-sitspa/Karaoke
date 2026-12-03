@@ -1,1 +1,19 @@
-* text=auto eol=lf 
+# Fine riga LF nel repository per tutti i file di testo
+* text=auto eol=lf
+
+# Script di Windows: CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Script Unix: sempre LF (gradlew deve funzionare anche da WSL e CI)
+gradlew text eol=lf
+*.sh text eol=lf
+
+# Binari
+*.wav binary
+*.png binary
+*.jpg binary
+*.ico binary
+*.jar binary
+*.keystore binary
+*.jks binary

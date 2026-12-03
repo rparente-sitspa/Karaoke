@@ -9,12 +9,15 @@
     "format": "prettier --write ."
   },
   "lint-staged": {
-    "*.js": [
+    "*.{js,mjs}": [
       "eslint --fix",
       "prettier --write"
     ],
     "*.{json,md,yml}": [
       "prettier --write"
+    ],
+    "*.{h,hpp,cpp}": [
+      "node scripts/clang-format.mjs"
     ]
   },
   "keywords": [],
