@@ -1,12 +1,26 @@
-root = true 
- 
-[*] 
-charset = utf-8 
-end_of_line = lf 
-indent_style = space 
-indent_size = 2 
-insert_final_newline = true 
-trim_trailing_whitespace = true 
- 
-[*.md] 
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 2
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.md]
 trim_trailing_whitespace = false
+
+# C++ e CMake: 4 spazi, come .clang-format
+[*.{h,hpp,cpp,c}]
+indent_size = 4
+
+[{CMakeLists.txt,*.cmake}]
+indent_size = 4
+
+# Android: stile ufficiale Kotlin e convenzione di Android Studio
+[*.{kt,kts,xml}]
+indent_size = 4
+
+[*.bat]
+end_of_line = crlf

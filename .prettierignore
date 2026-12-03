@@ -1,2 +1,10 @@
 package-lock.json
 CHANGELOG.md
+
+# Cartelle generate
+pc/build/
+pc/out/
+pc/vcpkg_installed/
+android/.gradle/
+android/**/build/
+android/**/.cxx/
