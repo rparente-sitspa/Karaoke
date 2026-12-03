@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Karaoke Mic</string>
+    <string name="subtitle">Usa il telefono come microfono per il PC</string>
+
+    <string name="ip_hint">IP del PC</string>
+    <string name="port_hint">Porta</string>
+    <string name="pin_hint">PIN</string>
+    <string name="connect">Connetti</string>
+    <string name="disconnect">Disconnetti</string>
+    <string name="help">IP, porta e PIN sono mostrati nella finestra di Karaoke Mic sul PC. Telefono e PC devono essere sulla stessa rete Wi-Fi.</string>
+
+    <!-- Stati (spec android-mic-client, "Stati mostrati") -->
+    <string name="state_disconnected">Disconnesso</string>
+    <string name="state_connecting">Connessione…</string>
+    <string name="state_connected">Connesso</string>
+    <string name="state_reconnecting">Riconnessione…</string>
+    <string name="state_wrong_pin">PIN errato</string>
+    <string name="state_server_full">Server pieno</string>
+    <string name="state_blocked">Bloccato, riprova tra qualche minuto</string>
+    <string name="state_version_mismatch">Versione non compatibile, aggiorna l\'app</string>
+    <string name="state_unreachable">PC non raggiungibile: controlla firewall e rete ospiti</string>
+
+    <string name="error_ip">Inserisci l\'IP del PC, per esempio 192.168.1.20</string>
+    <string name="error_port">La porta è un numero da 1 a 65535</string>
+    <string name="error_pin">Il PIN ha 4 cifre</string>
+    <string name="error_permission">Per trasmettere la voce al PC serve il permesso del microfono. Concedilo e premi di nuovo \"Connetti\" (se non compare la richiesta: Impostazioni › App › Karaoke Mic › Autorizzazioni).</string>
+    <string name="error_microphone">Microfono non disponibile: forse lo sta usando un\'altra app</string>
+    <string name="error_network">Impossibile usare la rete: controlla che il Wi-Fi sia attivo</string>
+
+    <string name="channel_name">Trasmissione del microfono</string>
+    <string name="notification_title">Karaoke Mic: microfono attivo</string>
+</resources>
